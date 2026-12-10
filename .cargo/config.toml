@@ -1,0 +1,7 @@
+[build]
+incremental = true
+
+[alias]
+ck = "check --workspace"
+b = "build --workspace"
+t = "test --workspace"
