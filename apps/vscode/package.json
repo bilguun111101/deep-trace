@@ -1,7 +1,7 @@
 {
-  "name": "deep-trace",
+  "name": "@deep-trace/vscode",
   "displayName": "deep-trace",
-  "description": "Deep code intelligent, semantic analysis, dependency tracing, diagnostics, and developer observability.",
+  "description": "Deep code intelligence, semantic analysis, dependency tracing, diagnostics, and developer observability.",
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.146.0"
@@ -14,7 +14,7 @@
   "contributes": {
     "commands": [
       {
-        "command": "deep-trace.helloWorld",
+        "command": "vscode.helloWorld",
         "title": "Hello World"
       }
     ]
